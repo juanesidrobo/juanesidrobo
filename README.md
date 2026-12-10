@@ -4,7 +4,7 @@
 
 Focused on clean architecture, database performance, and turning messy operational processes into reliable production systems.
 
-🌐 **Portfolio:** [juanesidrobo.com](https://juanesidrobo.com) · 💼 **LinkedIn:** [linkedin.com/in/juan-esteban-solarte](https://www.linkedin.com/in/juan-esteban-solarte-idrobo-a73a00206) · 📫 **Email:** juanes453@hotmail.com
+🌐 **Portfolio:** [juanesidrobo.com](https://juanesidrobo.com) · 💼 **LinkedIn:** [linkedin.com/in/juan-esteban-solarte-idrobo](https://www.linkedin.com/in/juan-esteban-solarte-idrobo) · 📫 **Email:** contact@juanesidrobo.com
 
 ---
 
